@@ -1,0 +1,21 @@
+# Packet Loss Burst Audit
+
+> Analyze consecutive missing sequence positions in bounded synthetic packet observation windows.
+
+Created and owned by Shoukhin. MIT. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, synthetic example and limits.
+- [Metadata](project-metadata.json): Structured discovery.
+- [License](LICENSE): MIT terms.
+
+## Source and tests
+- [Implementation](tool.py)
+- [Unit tests](test_tool.py)
+
+## Automation
+- Input: Inclusive first and last expected sequence numbers and unique received sequence numbers in that range.
+- Output: Expected and received counts, lost count, loss proportion, longest loss burst and inclusive missing ranges.
+- Example: python tool.py input.json
+- Test: python -m unittest -v
+- Limits: Requires a complete expected sequence window supplied by caller. No wraparound, packet capture, duplicate accounting, actual transmission or timing inference. Missing positions are inferred only within that declared window.

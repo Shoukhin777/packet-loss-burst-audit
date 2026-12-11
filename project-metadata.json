@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "packet-loss-burst-audit",
+  "title": "Packet Loss Burst Audit",
+  "summary": "Analyze consecutive missing sequence positions in bounded synthetic packet observation windows.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Inclusive first and last expected sequence numbers and unique received sequence numbers in that range.",
+    "outputs": "Expected and received counts, lost count, loss proportion, longest loss burst and inclusive missing ranges.",
+    "documentation": "README.md",
+    "limitations": "Requires a complete expected sequence window supplied by caller. No wraparound, packet capture, duplicate accounting, actual transmission or timing inference. Missing positions are inferred only within that declared window."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "packet-loss",
+    "network-monitoring",
+    "network-performance",
+    "sequence-numbers",
+    "telemetry",
+    "python",
+    "unlimitedbd-labs",
+    "automation",
+    "open-source",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#PacketLoss",
+    "#NetworkMonitoring",
+    "#NetworkPerformance",
+    "#SequenceNumbers",
+    "#Telemetry",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#Automation",
+    "#OpenSource",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Analyze consecutive missing sequence positions in bounded synthetic packet observation windows. Inputs: Inclusive first and last expected sequence numbers and unique received sequence numbers in that range. Outputs: Expected and received counts, lost count, loss proportion, longest loss burst and inclusive missing ranges. Limits: Requires a complete expected sequence window supplied by caller. No wraparound, packet capture, duplicate accounting, actual transmission or timing inference. Missing positions are inferred only within that declared window.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}
